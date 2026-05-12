@@ -386,9 +386,9 @@ Add screenshots here:
 
 ---
 
-## Metrics Server
+## ECR
 
-![Metrics](images/hpa.png)
+![ECR](images/pushing-code-to-ecr.png)
 
 ---
 
@@ -397,10 +397,11 @@ Add screenshots here:
 
 ## Pods Running
 
-![Pods](images/pods.png)
+![Podes](images/podes.png)
 
 ---
 
 # 👨‍💻 Author
+Zahida Parveen 
 
 Built and documented as part of a real-world DevOps + AI Voice Infrastructure learning journey.
